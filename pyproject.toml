@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = 'retainiq'
+version = '0.1.0'
+description = 'The platform provides explainable predictions and business insights to support data-driven retention strategies.'
+readme = 'README.md'
+requires-python = ">=3.12"
+[tool.setuptools]
+package-dir= {''='src'}
+[tool.setuptools.packages.find]
+where = ['src']
+dependencies = ["pandas", "numpy", "scikit-learn", "matplotlib", "seaborn", "scipy", "xgboost", "shap", "imbalanced-learn", "streamlit", "joblib"]
+[project.optional-dependencies]
+dev = ["pytest"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]

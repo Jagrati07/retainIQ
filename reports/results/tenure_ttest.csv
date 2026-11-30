@@ -1,0 +1,2 @@
+Feature,Test,Retained Mean,Churned Mean,T-statistic,P-value,Cohens d,P-value display
+tenure,Welch's t-test,37.56996521066873,17.979133226324237,-34.823818696312976,1.195494547260576e-232,-0.8522498343478222,< 0.001
